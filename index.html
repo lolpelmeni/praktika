@@ -1,0 +1,471 @@
+<!doctype html>
+<html lang="ru" class="no-js" data-theme="light" data-size="md">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ВекторХост — надёжный веб-хостинг</title>
+<meta name="description" content="Веб-хостинг на NVMe-дисках, защита от атак, бесплатный SSL и поддержка 24/7.">
+<script>document.documentElement.className = 'js';</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Golos+Text:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<a class="skip-link" href="#main">Перейти к основному содержанию</a>
+<div class="scroll-progress" aria-hidden="true"><span id="progress-bar"></span></div>
+
+<header class="header" id="header">
+  <div class="container header__inner">
+    <a class="logo" href="#top" id="logo" aria-label="ВекторХост — на главную">
+      <svg class="logo__mark" width="40" height="40" viewBox="0 0 40 40" aria-hidden="true">
+        <rect width="40" height="40" rx="11" class="logo__background"></rect>
+        <path d="M10 13l10 16 10-16" class="logo__letter-v"></path>
+        <circle cx="20" cy="11" r="2" class="logo__dot"></circle>
+      </svg>
+      <span class="logo__text">ВекторХост</span>
+    </a>
+    <button class="menu-toggle" id="burger" type="button" aria-expanded="false" aria-controls="menu" aria-label="Открыть меню">
+      <span></span><span></span><span></span>
+    </button>
+    <div class="header__menu" id="menu">
+      <nav class="header__nav" aria-label="Основная навигация">
+        <a href="#features">Возможности</a>
+        <a href="#lab">Защита</a>
+        <a href="#plans">Тарифы</a>
+        <a href="#services">Услуги</a>
+        <a href="#faq">Вопросы</a>
+        <a href="#contacts">Контакты</a>
+      </nav>
+      <div class="header__actions">
+        <a class="header__phone" href="tel:88000000000">8 (800) 000-00-00</a>
+        <button type="button" class="button button--primary" id="auth-btn" aria-haspopup="dialog">Зарегистрироваться</button>
+      </div>
+    </div>
+  </div>
+</header>
+
+<main id="main" tabindex="-1">
+  <span id="top"></span>
+
+  <!-- Первый экран -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="container hero__inner">
+      <div class="hero__text">
+        <p class="heading-label fade-up-on-load" style="--d:.05s">Веб-хостинг для бизнеса и разработчиков</p>
+        <h1 id="hero-title" class="fade-up-on-load" style="--d:.15s" aria-label="Надёжный хостинг для сайтов и онлайн-проектов">
+          <span aria-hidden="true">Надёжный хостинг для <span class="typing-headline"><span id="rotator-word">сайтов</span><span class="typing-headline__caret"></span></span></span>
+        </h1>
+        <p class="hero__lead fade-up-on-load" style="--d:.25s">Быстрые серверы на NVMe-дисках, защита от атак и круглосуточная поддержка на русском языке. Запустите сайт за несколько минут.</p>
+
+        <div class="domain-check fade-up-on-load" style="--d:.35s" role="group" aria-labelledby="domain-label">
+          <label id="domain-label" for="domain">Проверьте, свободен ли ваш домен</label>
+          <div class="domain-check__row">
+            <input id="domain" class="form-input" type="text" placeholder="example.ru" autocomplete="off">
+            <button type="button" class="button button--on-dark" id="domain-btn"><span class="button__label">Проверить домен</span><span class="button__spinner" aria-hidden="true"></span></button>
+          </div>
+          <div class="status-message" id="domain-status" role="status" aria-live="polite"></div>
+        </div>
+
+        <ul class="hero__benefits fade-up-on-load" style="--d:.45s">
+          <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12l4 4 10-10"/></svg>Бесплатный SSL</li>
+          <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12l4 4 10-10"/></svg>Ежедневные копии</li>
+          <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12l4 4 10-10"/></svg>Поддержка 24/7</li>
+        </ul>
+      </div>
+
+      <div class="hero__illustration fade-up-on-load" style="--d:.3s" id="hero-art">
+        <div class="hero-illustration">
+          <svg viewBox="0 0 460 400" role="img" aria-label="Иллюстрация: стойка серверов под защитой">
+            <g class="hero-illustration__stack">
+              <g class="hero-illustration__server" style="--i:0">
+                <rect class="server-body" x="40" y="40" width="340" height="86" rx="16"></rect>
+                <circle class="server-led server-led--green" cx="74" cy="83" r="7"></circle>
+                <circle class="server-led server-led--accent" cx="100" cy="83" r="7"></circle>
+                <rect class="server-bar server-bar--short-cycle" x="136" y="70" width="150" height="9" rx="4.5"></rect>
+                <rect class="server-bar server-bar--long-cycle" x="136" y="88" width="104" height="9" rx="4.5"></rect>
+                <rect class="server-bar" x="318" y="66" width="36" height="34" rx="8"></rect>
+              </g>
+              <g class="hero-illustration__server" style="--i:1">
+                <rect class="server-body" x="40" y="148" width="340" height="86" rx="16"></rect>
+                <circle class="server-led server-led--green" cx="74" cy="191" r="7" style="--l:.6s"></circle>
+                <circle class="server-led server-led--accent" cx="100" cy="191" r="7" style="--l:1.1s"></circle>
+                <rect class="server-bar server-bar--long-cycle" x="136" y="178" width="170" height="9" rx="4.5"></rect>
+                <rect class="server-bar server-bar--short-cycle" x="136" y="196" width="120" height="9" rx="4.5"></rect>
+                <rect class="server-bar" x="318" y="174" width="36" height="34" rx="8"></rect>
+              </g>
+              <g class="hero-illustration__server" style="--i:2">
+                <rect class="server-body" x="40" y="256" width="340" height="86" rx="16"></rect>
+                <circle class="server-led server-led--green" cx="74" cy="299" r="7" style="--l:.3s"></circle>
+                <circle class="server-led server-led--accent" cx="100" cy="299" r="7" style="--l:.9s"></circle>
+                <rect class="server-bar server-bar--short-cycle" x="136" y="286" width="130" height="9" rx="4.5"></rect>
+                <rect class="server-bar server-bar--long-cycle" x="136" y="304" width="150" height="9" rx="4.5"></rect>
+                <rect class="server-bar" x="318" y="282" width="36" height="34" rx="8"></rect>
+              </g>
+            </g>
+            <g class="hero-illustration__packets" aria-hidden="true">
+              <circle class="data-packet" cx="410" cy="330" r="5" style="--p:0s"></circle>
+              <circle class="data-packet" cx="410" cy="330" r="5" style="--p:.9s"></circle>
+              <circle class="data-packet" cx="410" cy="330" r="5" style="--p:1.8s"></circle>
+              <line class="hero-illustration__wire" x1="410" y1="40" x2="410" y2="330"></line>
+            </g>
+            <g class="hero-illustration__shield">
+              <circle cx="372" cy="318" r="46" class="shield-icon__background"></circle>
+              <circle cx="372" cy="318" r="46" class="shield-icon__pulse"></circle>
+              <path d="M372 292l22 8v14c0 12-9 20-22 24-13-4-22-12-22-24v-14l22-8z" class="shield-icon__outline"></path>
+              <path d="M362 318l8 8 14-16" class="shield-icon__outline shield-icon__checkmark"></path>
+            </g>
+          </svg>
+        </div>
+      </div>
+    </div>
+    <a class="scroll-hint" href="#features" aria-label="Прокрутить к возможностям"><span></span></a>
+  </section>
+
+  <!-- Возможности -->
+  <section class="section" id="features" aria-labelledby="features-title">
+    <div class="container">
+      <div class="section__header reveal-on-scroll">
+        <h2 id="features-title">Всё, что нужно для стабильной работы сайта</h2>
+        <p class="text-muted section__lead">Мы берём на себя техническую часть, чтобы вы занимались развитием проекта.</p>
+      </div>
+      <div class="grid grid--features">
+        <article class="card spotlight-on-hover reveal-on-scroll" style="--d:0s">
+          <div class="feature-card__icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6c0-1.7 3.6-3 8-3s8 1.3 8 3-3.6 3-8 3-8-1.3-8-3z M4 6v6c0 1.7 3.6 3 8 3s8-1.3 8-3V6 M4 12v6c0 1.7 3.6 3 8 3s8-1.3 8-3v-6"/></svg></div>
+          <h3>Быстрые NVMe-диски</h3>
+          <p class="text-muted">Страницы открываются быстрее, а базы данных работают без задержек даже в часы пик.</p>
+        </article>
+        <article class="card spotlight-on-hover reveal-on-scroll" style="--d:.08s">
+          <div class="feature-card__icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l8 3v6c0 4.5-3.2 8-8 9-4.8-1-8-4.5-8-9V6l8-3z M9 12l2 2 4-4"/></svg></div>
+          <h3>Защита от атак</h3>
+          <p class="text-muted">Фильтрация вредоносного трафика и защита от DDoS-атак включены во все тарифы.</p>
+        </article>
+        <article class="card spotlight-on-hover reveal-on-scroll" style="--d:.16s">
+          <div class="feature-card__icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12a9 9 0 1 0 3-6.7 M3 4v5h5 M12 8v4l3 2"/></svg></div>
+          <h3>Резервные копии</h3>
+          <p class="text-muted">Ежедневные копии хранятся отдельно от сайта. Восстановление занимает несколько кликов.</p>
+        </article>
+        <article class="card spotlight-on-hover reveal-on-scroll" style="--d:0s">
+          <div class="feature-card__icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 11h12v9H6z M8 11V8a4 4 0 0 1 8 0v3"/></svg></div>
+          <h3>Бесплатный SSL</h3>
+          <p class="text-muted">Сертификат подключается автоматически и продлевается без вашего участия.</p>
+        </article>
+        <article class="card spotlight-on-hover reveal-on-scroll" style="--d:.08s">
+          <div class="feature-card__icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8h13 M13 4l4 4-4 4 M20 16H7 M11 12l-4 4 4 4"/></svg></div>
+          <h3>Бесплатный перенос</h3>
+          <p class="text-muted">Перенесём сайт и почту с другого хостинга без простоев и потери данных.</p>
+        </article>
+        <article class="card spotlight-on-hover reveal-on-scroll" style="--d:.16s">
+          <div class="feature-card__icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 14v-2a8 8 0 0 1 16 0v2 M4 14h3v5H4z M17 14h3v5h-3z M20 19c0 1.5-2 2-5 2"/></svg></div>
+          <h3>Поддержка 24/7</h3>
+          <p class="text-muted">Специалисты отвечают круглосуточно в чате, по телефону и по электронной почте.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Стенд защиты: фирменная интерактивная секция -->
+  <section class="protection-demo" id="lab" aria-labelledby="lab-title">
+    <div class="container">
+      <div class="protection-demo__header reveal-on-scroll">
+        <p class="heading-label">Стенд защиты</p>
+        <h2 id="lab-title">Испытайте защиту сами</h2>
+        <p class="protection-demo__lead">Задайте нагрузку, запустите имитацию DDoS-атаки и посмотрите, что произойдёт с сервером с защитой и без неё.</p>
+      </div>
+      <div class="protection-demo__layout">
+        <figure class="protection-demo__stage reveal-on-scroll">
+          <canvas id="lab-canvas" width="720" height="420" role="img" aria-label="Схема стенда: запросы посетителей и атакующие запросы идут к серверу через щит защиты. Состояние описано в тексте справа."></canvas>
+          <figcaption class="protection-demo__legend">
+            <span><i class="legend-swatch legend-swatch--visitor" aria-hidden="true"></i>Запросы посетителей</span>
+            <span><i class="legend-swatch legend-swatch--attack" aria-hidden="true"></i>Атакующие запросы</span>
+            <span><i class="legend-swatch legend-swatch--shield" aria-hidden="true"></i>Щит защиты</span>
+          </figcaption>
+        </figure>
+
+        <div class="protection-demo__panel reveal-on-scroll" style="--d:.1s">
+          <div class="protection-demo__control">
+            <div class="protection-demo__label"><label for="lab-visitors">Посетителей в сутки</label><output id="lab-visitors-out" for="lab-visitors">1 600</output></div>
+            <input id="lab-visitors" class="protection-demo__slider" type="range" min="0" max="100" value="40" step="1">
+          </div>
+
+          <div class="protection-demo__control">
+            <button type="button" class="toggle-switch" id="lab-shield" role="switch" aria-checked="true">
+              <span class="toggle-switch__track" aria-hidden="true"><span class="toggle-switch__knob"></span></span>
+              <span class="toggle-switch__text">Защита включена</span>
+            </button>
+          </div>
+
+          <button type="button" class="button button--danger button--full-width" id="lab-attack">Запустить DDoS-атаку</button>
+
+          <p class="protection-demo__status" id="lab-status" role="status" aria-live="polite">Защита включена. Сервер работает в штатном режиме.</p>
+
+          <dl class="protection-demo__stats">
+            <div><dt>Обработано запросов</dt><dd id="lab-served">0</dd></div>
+            <div><dt>Отражено атак</dt><dd id="lab-blocked">0</dd></div>
+          </dl>
+
+          <div class="protection-demo__load">
+            <div class="protection-demo__label"><span id="lab-load-label">Нагрузка на сервер</span><span><span id="lab-load">0</span>&nbsp;% · <span id="lab-load-word">норма</span></span></div>
+            <div class="load-meter" id="lab-meter" role="meter" aria-labelledby="lab-load-label" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><span id="lab-meter-fill" class="load-meter__fill"></span></div>
+          </div>
+
+          <div class="protection-demo__recommendation">
+            <p>Для такой нагрузки подойдёт тариф <strong id="lab-rec-name">Старт</strong></p>
+            <a class="button button--on-dark" id="lab-rec-btn" href="#plan-start">Посмотреть тариф</a>
+          </div>
+        </div>
+      </div>
+      <p class="protection-demo__note reveal-on-scroll">Это упрощённая демонстрация: цифры и поведение сервера условные и не отражают реальные показатели.</p>
+    </div>
+  </section>
+
+  <!-- Тарифы -->
+  <section class="section section--plans" id="plans" aria-labelledby="plans-title">
+    <div class="container">
+      <div class="plans__header reveal-on-scroll">
+        <div class="section__header">
+          <h2 id="plans-title">Тарифы виртуального хостинга</h2>
+          <p class="text-muted section__lead">Выберите подходящий тариф. Сменить его можно в любой момент.</p>
+        </div>
+        <div class="billing-switch" role="group" aria-label="Срок оплаты">
+          <button type="button" class="billing-switch__option" data-period="month" aria-pressed="true">На 1 месяц</button>
+          <button type="button" class="billing-switch__option" data-period="year" aria-pressed="false">На 12 месяцев (−20&nbsp;%)</button>
+        </div>
+      </div>
+
+      <div class="grid grid--plans">
+        <article class="card plan reveal-on-scroll" id="plan-start" style="--d:0s">
+          <div class="plan__header"><h3>Старт</h3></div>
+          <p class="text-muted plan__description">Для сайта-визитки, лендинга или личного блога.</p>
+          <div class="price">
+            <div class="price__row"><span class="price__amount"><span data-price="199">199</span>&nbsp;₽</span><span class="price__old-amount" hidden><s>199&nbsp;₽</s></span></div>
+            <span class="text-muted text-small price__period">в месяц</span>
+          </div>
+          <a class="button button--outline button--full-width" href="#contacts">Заказать тариф «Старт»</a>
+          <ul class="feature-list">
+            <li>1 сайт</li><li>10 ГБ на NVMe-диске</li><li>Бесплатный SSL-сертификат</li><li>5 почтовых ящиков</li><li>Поддержка 24/7</li>
+          </ul>
+        </article>
+        <article class="card plan is-selected reveal-on-scroll" id="plan-business" style="--d:.1s">
+          <div class="plan__header"><h3>Бизнес</h3><span class="plan__badge">Рекомендуем</span></div>
+          <p class="text-muted plan__description">Для интернет-магазинов и корпоративных сайтов.</p>
+          <div class="price">
+            <div class="price__row"><span class="price__amount"><span data-price="449">449</span>&nbsp;₽</span><span class="price__old-amount" hidden><s>449&nbsp;₽</s></span></div>
+            <span class="text-muted text-small price__period">в месяц</span>
+          </div>
+          <a class="button button--primary button--full-width" href="#contacts">Заказать тариф «Бизнес»</a>
+          <ul class="feature-list">
+            <li>10 сайтов</li><li>50 ГБ на NVMe-диске</li><li>Бесплатный SSL-сертификат</li><li>Ежедневные резервные копии</li><li>Почта без ограничений</li><li>Поддержка 24/7</li>
+          </ul>
+        </article>
+        <article class="card plan reveal-on-scroll" id="plan-pro" style="--d:.2s">
+          <div class="plan__header"><h3>Профи</h3></div>
+          <p class="text-muted plan__description">Для высоконагруженных проектов и студий.</p>
+          <div class="price">
+            <div class="price__row"><span class="price__amount"><span data-price="899">899</span>&nbsp;₽</span><span class="price__old-amount" hidden><s>899&nbsp;₽</s></span></div>
+            <span class="text-muted text-small price__period">в месяц</span>
+          </div>
+          <a class="button button--outline button--full-width" href="#contacts">Заказать тариф «Профи»</a>
+          <ul class="feature-list">
+            <li>50 сайтов</li><li>200 ГБ на NVMe-диске</li><li>Выделенные ресурсы процессора и памяти</li><li>Тестовая площадка для разработки</li><li>Резервные копии и восстановление</li><li>Приоритетная поддержка</li>
+          </ul>
+        </article>
+      </div>
+      <p class="text-muted text-small reveal-on-scroll">Цены и состав тарифов приведены для примера и подлежат уточнению. Все цены указаны в рублях, включая НДС.</p>
+    </div>
+  </section>
+
+  <!-- Услуги -->
+  <section class="section section--surface" id="services" aria-labelledby="services-title">
+    <div class="container">
+      <h2 id="services-title" class="reveal-on-scroll heading-narrow">Когда сайту становится тесно на виртуальном хостинге</h2>
+      <div class="grid grid--services">
+        <article class="service-card reveal-on-scroll" style="--d:0s">
+          <h3>VPS и VDS</h3>
+          <p class="text-muted">Виртуальные серверы с полным доступом и гибкой настройкой ресурсов.</p>
+          <button type="button" class="text-link" data-service="vps" aria-haspopup="dialog" aria-label="Узнать подробнее о VPS и VDS">Узнать подробнее <span aria-hidden="true">&rarr;</span></button>
+        </article>
+        <article class="service-card reveal-on-scroll" style="--d:.08s">
+          <h3>Выделенные серверы</h3>
+          <p class="text-muted">Физические серверы целиком в вашем распоряжении для сложных проектов.</p>
+          <button type="button" class="text-link" data-service="dedic" aria-haspopup="dialog" aria-label="Узнать подробнее о выделенных серверах">Узнать подробнее <span aria-hidden="true">&rarr;</span></button>
+        </article>
+        <article class="service-card reveal-on-scroll" style="--d:.16s">
+          <h3>Регистрация доменов</h3>
+          <p class="text-muted">Регистрация и продление доменов в популярных зонах, включая .ru и .рф.</p>
+          <button type="button" class="text-link" data-service="domains" aria-haspopup="dialog" aria-label="Узнать подробнее о регистрации доменов">Узнать подробнее <span aria-hidden="true">&rarr;</span></button>
+        </article>
+        <article class="service-card reveal-on-scroll" style="--d:.24s">
+          <h3>SSL-сертификаты</h3>
+          <p class="text-muted">Сертификаты для защиты данных посетителей и повышения доверия к сайту.</p>
+          <button type="button" class="text-link" data-service="ssl" aria-haspopup="dialog" aria-label="Узнать подробнее о SSL-сертификатах">Узнать подробнее <span aria-hidden="true">&rarr;</span></button>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Шаги -->
+  <section class="section" aria-labelledby="steps-title">
+    <div class="container">
+      <h2 id="steps-title" class="reveal-on-scroll">Как начать работу</h2>
+      <ol class="steps" id="steps">
+        <li class="reveal-on-scroll" style="--d:0s">
+          <span class="steps__number" aria-hidden="true">1</span>
+          <h3><span class="visually-hidden">Шаг 1. </span>Выберите тариф</h3>
+          <p class="text-muted">Подберите план под задачи сайта. Если сомневаетесь, менеджер подскажет.</p>
+        </li>
+        <li class="reveal-on-scroll" style="--d:.15s">
+          <span class="steps__number" aria-hidden="true">2</span>
+          <h3><span class="visually-hidden">Шаг 2. </span>Подключите домен</h3>
+          <p class="text-muted">Зарегистрируйте новый домен или привяжите уже существующий.</p>
+        </li>
+        <li class="reveal-on-scroll" style="--d:.3s">
+          <span class="steps__number" aria-hidden="true">3</span>
+          <h3><span class="visually-hidden">Шаг 3. </span>Запустите сайт</h3>
+          <p class="text-muted">Загрузите файлы или установите готовую систему управления в один клик.</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section section--faq" id="faq" aria-labelledby="faq-title">
+    <div class="container container--narrow">
+      <h2 id="faq-title" class="reveal-on-scroll">Частые вопросы</h2>
+      <div class="faq">
+        <details class="reveal-on-scroll"><summary>Как перенести сайт к вам с другого хостинга?</summary><div class="faq__answer"><p class="text-muted">Специалисты поддержки бесплатно перенесут сайт и почту на новый тариф. Вам достаточно передать доступы к текущему хостингу.</p></div></details>
+        <details class="reveal-on-scroll" style="--d:.06s"><summary>Можно ли сменить тариф позже?</summary><div class="faq__answer"><p class="text-muted">Да. Переход на другой тариф выполняется в личном кабинете без остановки сайта, а оплаченный период пересчитывается.</p></div></details>
+        <details class="reveal-on-scroll" style="--d:.12s"><summary>Как устроено резервное копирование?</summary><div class="faq__answer"><p class="text-muted">Копии создаются ежедневно и хранятся на отдельном хранилище. Восстановить сайт из копии можно самостоятельно в личном кабинете.</p></div></details>
+        <details class="reveal-on-scroll" style="--d:.18s"><summary>Какие способы оплаты доступны?</summary><div class="faq__answer"><p class="text-muted">Банковские карты, система быстрых платежей и безналичный расчёт по счёту для юридических лиц и индивидуальных предпринимателей.</p></div></details>
+        <details class="reveal-on-scroll" style="--d:.24s"><summary>Как связаться со службой поддержки?</summary><div class="faq__answer"><p class="text-muted">Круглосуточно через чат в личном кабинете, по телефону и по электронной почте. Мы отвечаем на русском языке.</p></div></details>
+      </div>
+    </div>
+  </section>
+
+  <!-- Контакты -->
+  <section class="contacts" id="contacts" aria-labelledby="contacts-title">
+    <div class="container contacts__inner">
+      <div class="contacts__text reveal-on-scroll">
+        <h2 id="contacts-title">Остались вопросы? Мы поможем выбрать тариф</h2>
+        <p class="section__lead contacts__intro">Оставьте заявку, и менеджер свяжется с вами в рабочее время.</p>
+        <dl class="contacts__details">
+          <dt>Телефон</dt><dd>8 (800) 000-00-00</dd>
+          <dt>Почта</dt><dd>info@example.ru</dd>
+          <dt>Поддержка</dt><dd>Круглосуточно</dd>
+          <dt>Офис</dt><dd>г. [Город], ул. [Улица], д. [№]</dd>
+        </dl>
+      </div>
+      <form class="card lead-form reveal-on-scroll" id="lead-form" novalidate style="--d:.1s">
+        <h3>Заявка на подключение</h3>
+        <p class="lead-form__selected-plan" id="f-plan" hidden>
+          <span id="f-plan-text"></span>
+          <button type="button" id="f-plan-clear" aria-label="Убрать выбранный тариф"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+        </p>
+        <div class="form-group">
+          <label for="f-name">Ваше имя <span class="text-muted required-note">(обязательно)</span></label>
+          <input id="f-name" class="form-input" type="text" autocomplete="name" required>
+        </div>
+        <div class="form-group">
+          <label for="f-mail">Электронная почта <span class="text-muted required-note">(обязательно)</span></label>
+          <input id="f-mail" class="form-input" type="email" autocomplete="email" required>
+        </div>
+        <div class="form-group">
+          <label for="f-msg">Сообщение</label>
+          <textarea id="f-msg" class="form-input" rows="4"></textarea>
+        </div>
+        <div class="consent-checkbox-row">
+          <input id="f-consent" type="checkbox" required>
+          <label for="f-consent" class="text-muted text-small">Я согласен на обработку персональных данных в соответствии с <a href="#footer">политикой конфиденциальности</a></label>
+        </div>
+        <button type="submit" class="button button--primary button--full-width"><span class="button__label">Отправить заявку</span></button>
+        <div class="status-message" id="form-status" role="status" aria-live="polite"></div>
+        <button type="button" class="button button--outline button--full-width" id="f-cab-btn" hidden></button>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer class="footer" id="footer">
+  <div class="container">
+    <p class="text-muted text-small">© 2026 ВекторХост. Все права защищены.</p>
+  </div>
+</footer>
+
+
+<p class="visually-hidden" id="auth-live" role="status" aria-live="polite"></p>
+
+<dialog class="modal" id="reg-modal" aria-labelledby="reg-title">
+  <div class="modal__header">
+    <h3 id="reg-title">Регистрация</h3>
+    <button type="button" class="modal__close" data-close aria-label="Закрыть окно"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+  </div>
+  <p class="text-muted">Создайте аккаунт, чтобы заказывать тарифы и управлять сайтами в личном кабинете.</p>
+  <form id="reg-form" class="registration-form" novalidate>
+    <div class="form-group">
+      <label for="reg-name">Имя <span class="text-muted required-note">(обязательно)</span></label>
+      <input id="reg-name" class="form-input" type="text" autocomplete="name" required>
+    </div>
+    <div class="form-group">
+      <label for="reg-mail">Электронная почта <span class="text-muted required-note">(обязательно)</span></label>
+      <input id="reg-mail" class="form-input" type="email" autocomplete="email" required>
+    </div>
+    <div class="form-group">
+      <label for="reg-pass">Пароль <span class="text-muted required-note">(не короче 8 символов)</span></label>
+      <input id="reg-pass" class="form-input" type="password" autocomplete="new-password" minlength="8" required>
+    </div>
+    <div class="consent-checkbox-row">
+      <input id="reg-consent" type="checkbox" required>
+      <label for="reg-consent" class="text-muted text-small">Я согласен на обработку персональных данных в соответствии с <a href="#footer" data-close>политикой конфиденциальности</a></label>
+    </div>
+    <button type="submit" class="button button--primary button--full-width">Зарегистрироваться</button>
+    <p class="status-message registration-form__status" id="reg-status" role="status" aria-live="polite"></p>
+  </form>
+  <p class="text-muted text-small">Демонстрация: данные никуда не отправляются, пароль не сохраняется.</p>
+</dialog>
+
+<dialog class="modal" id="acc-modal" aria-labelledby="acc-title">
+  <div class="modal__header">
+    <h3 id="acc-title">Личный кабинет</h3>
+    <button type="button" class="modal__close" data-close aria-label="Закрыть окно"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+  </div>
+  <p class="account__greeting" id="acc-hello"></p>
+  <dl class="account__details">
+    <dt>Почта</dt><dd id="acc-mail"></dd>
+    <dt>Тариф</dt><dd id="acc-plan-info">не выбран</dd>
+    <dt>Сайты</dt><dd>пока нет</dd>
+    <dt>Домены</dt><dd>пока нет</dd>
+  </dl>
+  <div class="modal__actions">
+    <button type="button" class="button button--primary" id="acc-plan">Выбрать тариф</button>
+    <button type="button" class="button button--outline" id="acc-logout">Выйти</button>
+  </div>
+  <p class="text-muted text-small">Демонстрация: это макет личного кабинета.</p>
+</dialog>
+
+<dialog class="modal" id="svc-modal" aria-labelledby="svc-title">
+  <div class="modal__header">
+    <h3 id="svc-title"></h3>
+    <button type="button" class="modal__close" id="svc-close" aria-label="Закрыть окно">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+    </button>
+  </div>
+  <p class="text-muted modal__description" id="svc-lead"></p>
+  <ul class="feature-list" id="svc-list"></ul>
+  <p class="modal__price" id="svc-price"></p>
+  <div class="modal__actions">
+    <button type="button" class="button button--primary" id="svc-cta">Оставить заявку</button>
+    <button type="button" class="button button--outline" id="svc-cancel">Закрыть</button>
+  </div>
+  <p class="text-muted text-small">Состав и цены приведены для примера и подлежат уточнению.</p>
+</dialog>
+
+<button type="button" class="back-to-top" id="totop" aria-label="Наверх">
+  <svg viewBox="0 0 44 44" aria-hidden="true"><circle class="back-to-top__track" cx="22" cy="22" r="19"></circle><circle class="back-to-top__ring" id="totop-ring" cx="22" cy="22" r="19"></circle><path class="back-to-top__arrow" d="M22 28V16 M16 21l6-6 6 6"></path></svg>
+</button>
+
+<svg class="rocket-animation" id="rocket" viewBox="0 0 48 48" aria-hidden="true"><path d="M24 4c6 5 9 12 8 22l-4 4h-8l-4-4C15 16 18 9 24 4z"/><circle cx="24" cy="18" r="3.2"/><path d="M16 26l-6 8 8-2 M32 26l6 8-8-2" /><path class="rocket-animation__flame" d="M21 32c0 5 3 9 3 9s3-4 3-9"/></svg>
+<canvas class="confetti-canvas" id="confetti" aria-hidden="true"></canvas>
+
+<script src="js/main.js"></script>
+</body>
+</html>
